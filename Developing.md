@@ -19,4 +19,4 @@ credentials ++= Seq(
 ## Release procedure
 - Run `sbt release` and follow the instructions
 - Go to [oss.sonatype.org](https://oss.sonatype.org/), find the staging repository, "close" and "release"
-- Add changelog to releases page
+- Add changelog to [releases](https://github.com/spotify/ratatool/releases) page
