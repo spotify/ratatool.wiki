@@ -1,5 +1,3 @@
-# Style Guide
-
 # Releasing
 ## Prerequisites
 
