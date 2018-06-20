@@ -13,6 +13,7 @@ credentials ++= Seq(
     "$PASSWORD"))
 ```
 - Create a PGP key, for example on [keybase.io](https://keybase.io/)
+- Set up PGP key for use in SBT using [sbt-pgp](https://www.scala-sbt.org/sbt-pgp/usage.html)
 
 ## Release procedure
 - Run `sbt release` and follow the instructions
