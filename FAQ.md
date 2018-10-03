@@ -18,6 +18,7 @@
     at com.spotify.ratatool.diffy.BigDiffy$.diffTableRow(BigDiffy.scala:282)
     at com.spotify.ratatool.diffy.BigDiffy$.run(BigDiffy.scala:480)
     at com.spotify.ratatool.tool.Ratatool$.main(Ratatool.scala:43)
-    at com.spotify.ratatool.tool.Ratatool.main(Ratatool.scala)```
+    at com.spotify.ratatool.tool.Ratatool.main(Ratatool.scala)
+```
 
 If you see an error that looks something like this, verify that you are on Java 1.8. Beam (at least still as of Beam 2.6.0 and Scio 0.6.1) requires Java 1.8.
